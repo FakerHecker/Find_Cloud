@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Host Inspector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Cloud Host Inspector</h1>
+    <p>Nhập tên miền website, hệ thống sẽ tra A/AAAA/CNAME, tìm IP và gợi ý nhà cung cấp cloud.</p>
+
+    <form id="inspectForm">
+      <label for="domain">Domain</label>
+      <div class="row">
+        <input id="domain" name="domain" type="text" placeholder="example.com" required />
+        <button type="submit">Tra cứu</button>
+      </div>
+    </form>
+
+    <p id="status" class="status"></p>
+
+    <section>
+      <h2>Kết quả</h2>
+      <div id="summary" class="card"></div>
+      <pre id="output"></pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

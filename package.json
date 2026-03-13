@@ -1,0 +1,13 @@
+{
+  "name": "cloud-host-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple web app to inspect website host IP and infer cloud provider",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
